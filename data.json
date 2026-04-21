@@ -1,0 +1,562 @@
+{
+    "week_start_date": "2025-11-02",
+    "full_open_selector_day_states": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+    ],
+    "employees": [
+        {
+            "name": "Liam",
+            "role": "Head",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Dinner",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Dinner",
+                "Thursday": "Dinner",
+                "Friday": "Dinner",
+                "Saturday": "Dinner"
+            }
+        },
+        {
+            "name": "Noah",
+            "role": "Head",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Dinner",
+                "Tuesday": "Dinner",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Dinner",
+                "Saturday": "Dinner"
+            }
+        },
+        {
+            "name": "James",
+            "role": "Lead (Head)",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Both",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Emma",
+            "role": "Lead (Head)",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Dinner",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Oliver",
+            "role": "Lead",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Both",
+                "Tuesday": "Dinner",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Elijah",
+            "role": "Lead",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Both",
+                "Tuesday": "Off",
+                "Wednesday": "Both",
+                "Thursday": "Lunch",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "William",
+            "role": "Lead",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Lunch",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Olivia",
+            "role": "Server",
+            "gender": "F",
+            "days": 0,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Off",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Benjamin",
+            "role": "Server",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Lunch",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Sophia",
+            "role": "Server",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Off",
+                "Tuesday": "Dinner",
+                "Wednesday": "Both",
+                "Thursday": "Dinner",
+                "Friday": "Dinner",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Lucas",
+            "role": "Server",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Dinner",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Isabella",
+            "role": "Server",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Both",
+                "Tuesday": "Both",
+                "Wednesday": "Off",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Henry",
+            "role": "Server",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Off",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Ava",
+            "role": "Server",
+            "gender": "F",
+            "days": 1,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Off",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Alexander",
+            "role": "Server",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Both",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Charlotte",
+            "role": "Server",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Off",
+                "Tuesday": "Dinner",
+                "Wednesday": "Dinner",
+                "Thursday": "Dinner",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Mason",
+            "role": "Server",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Both",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Amelia",
+            "role": "Server",
+            "gender": "F",
+            "days": 2,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Dinner",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Harper",
+            "role": "Server",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Both",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Lunch",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Lily",
+            "role": "Server",
+            "gender": "F",
+            "days": 2,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Off",
+                "Friday": "Both",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Emily",
+            "role": "Server",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Off",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Owen",
+            "role": "Server",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Off",
+                "Tuesday": "Dinner",
+                "Wednesday": "Dinner",
+                "Thursday": "Dinner",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Daniel",
+            "role": "Runner",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Dinner",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Jacob",
+            "role": "Runner",
+            "gender": "M",
+            "days": 5,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Off",
+                "Tuesday": "Both",
+                "Wednesday": "Off",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Logan",
+            "role": "Runner",
+            "gender": "M",
+            "days": 2,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Both",
+                "Tuesday": "Both",
+                "Wednesday": "Both",
+                "Thursday": "Both",
+                "Friday": "Lunch",
+                "Saturday": "Dinner"
+            }
+        },
+        {
+            "name": "Jackson",
+            "role": "Runner",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Off",
+                "Tuesday": "Both",
+                "Wednesday": "Off",
+                "Thursday": "Both",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Sebastian",
+            "role": "Runner",
+            "gender": "M",
+            "days": 4,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Lunch",
+                "Tuesday": "Dinner",
+                "Wednesday": "Both",
+                "Thursday": "Dinner",
+                "Friday": "Both",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Jack",
+            "role": "Runner",
+            "gender": "M",
+            "days": 3,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Lunch",
+                "Tuesday": "Off",
+                "Wednesday": "Both",
+                "Thursday": "Off",
+                "Friday": "Lunch",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Abigail",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 2,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Both",
+                "Tuesday": "Off",
+                "Wednesday": "Lunch",
+                "Thursday": "Off",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Madison",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 4,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Off",
+                "Tuesday": "Both",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Off",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Ella",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Lunch",
+                "Monday": "Off",
+                "Tuesday": "Dinner",
+                "Wednesday": "Off",
+                "Thursday": "Both",
+                "Friday": "Lunch",
+                "Saturday": "Off"
+            }
+        },
+        {
+            "name": "Scarlett",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Dinner",
+                "Tuesday": "Off",
+                "Wednesday": "Dinner",
+                "Thursday": "Dinner",
+                "Friday": "Off",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Grace",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Dinner",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Off",
+                "Friday": "Lunch",
+                "Saturday": "Dinner"
+            }
+        },
+        {
+            "name": "Chloe",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Off",
+                "Monday": "Off",
+                "Tuesday": "Off",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Victoria",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 3,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Dinner",
+                "Tuesday": "Dinner",
+                "Wednesday": "Both",
+                "Thursday": "Off",
+                "Friday": "Both",
+                "Saturday": "Both"
+            }
+        },
+        {
+            "name": "Riley",
+            "role": "Hostess",
+            "gender": "F",
+            "days": 2,
+            "availability": {
+                "Sunday": "Both",
+                "Monday": "Lunch",
+                "Tuesday": "Dinner",
+                "Wednesday": "Off",
+                "Thursday": "Dinner",
+                "Friday": "Off",
+                "Saturday": "Off"
+            }
+        }
+    ],
+    "weights": {
+        "lead_lunch_fairness": 50,
+        "shift_distribution_base": 60,
+        "shift_distribution_seniority": 35,
+        "seniority_balance": 2,
+        "clopening": 30,
+        "gender_balance": 5
+    }
+}
